@@ -125,7 +125,6 @@ def _evaluate_adversarial(
         return {"available": False}
     adv_df = pd.read_csv(adv_path)
     texts = adv_df["text"].astype(str).tolist()
-    y_true = adv_df["expected_label"].astype(int).to_numpy()
     ml_probs = predict_ml_fn(texts)
     hybrid_probs = _apply_rules_batch(texts, ml_probs)
 

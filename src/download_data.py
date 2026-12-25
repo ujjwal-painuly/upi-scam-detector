@@ -66,19 +66,60 @@ def download_uci_sms(raw_dir: Path = RAW_DIR) -> Path | None:
 
 
 def _parse_json_or_jsonl(raw_bytes: bytes) -> list[dict[str, Any]]:
-    text = raw_bytes.decode("utf-8", errors="replace").strip()
+    text = raw_bytes.decode("utf-8-sig", errors="replace").strip()
     if not text:
         return []
-    if text.startswith("["):
+    # 1. Standard JSON array (or dict wrapping a list)
+    try:
         parsed = json.loads(text)
-        return parsed if isinstance(parsed, list) else []
+        if isinstance(parsed, list):
+            return parsed
+        if isinstance(parsed, dict):
+            for key in ("data", "rows", "train", "examples", "messages"):
+                val = parsed.get(key)
+                if isinstance(val, list):
+                    return val
+    except json.JSONDecodeError as exc:
+        print(f"[download] Standard JSON parse failed ({exc}); head={text[:120]!r}")
+
+    # 2. JSON Lines (one JSON object per line)
     rows: list[dict[str, Any]] = []
+    ok = True
     for line in text.splitlines():
         line = line.strip()
         if not line:
             continue
-        rows.append(json.loads(line))
-    return rows
+        try:
+            obj = json.loads(line)
+            if isinstance(obj, dict):
+                rows.append(obj)
+            else:
+                ok = False
+                break
+        except json.JSONDecodeError:
+            ok = False
+            break
+    if ok and rows:
+        return rows
+
+    # 3. Trailing-comma cleanup or Python-style dict list fallback (literal_eval is safe).
+    import ast
+    import re
+
+    cleaned = re.sub(r",\s*([}\]])", r"\1", text)
+    try:
+        parsed = json.loads(cleaned)
+        if isinstance(parsed, list):
+            return parsed
+    except json.JSONDecodeError:
+        pass
+    try:
+        parsed = ast.literal_eval(text)
+        if isinstance(parsed, list):
+            return parsed
+    except (ValueError, SyntaxError) as exc:
+        print(f"[download] literal_eval fallback failed: {exc}")
+    return []
 
 
 def download_hf_hinglish(raw_dir: Path = RAW_DIR) -> Path | None:
@@ -108,6 +149,7 @@ def download_hf_hinglish(raw_dir: Path = RAW_DIR) -> Path | None:
             resp = requests.get(file_url, timeout=TIMEOUT)
             resp.raise_for_status()
             rows = _parse_json_or_jsonl(resp.content)
+            print(f"[download] Parsed {len(rows)} row(s) from {rel_path}")
             if rows and isinstance(rows[0], dict) and "text" in rows[0] and "label" in rows[0]:
                 target.write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
                 print(f"[download] Saved {len(rows)} rows to {target}")
