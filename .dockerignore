@@ -1,0 +1,14 @@
+__pycache__
+*.pyc
+.git
+.github
+venv
+.venv
+tests
+notebooks
+docs
+data/raw
+data/processed
+*.log
+.env*
+feedback

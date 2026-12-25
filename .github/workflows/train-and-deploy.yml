@@ -1,0 +1,93 @@
+name: Train, Verify & Deploy Pages
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "docs/**"
+      - "README.md"
+      - "LICENSE"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  train-and-verify:
+    runs-on: ubuntu-latest
+    outputs:
+      trained_commit: ${{ steps.commit_artifacts.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements-dev.txt
+
+      - name: Download public datasets (UCI + HF Hinglish)
+        run: python -m src.download_data
+
+      - name: Prepare leakage-free grouped splits
+        run: python -m src.prepare_data
+
+      - name: Train all models, evaluate & generate plots
+        run: python -m src.train
+
+      - name: Export compact web model JSON & parity fixtures
+        run: python -m src.export_web_model
+
+      - name: Lint with ruff
+        run: ruff check src api tests
+
+      - name: Run full pytest suite against trained model
+        run: pytest -v
+
+      - name: Verify 100% Python <-> JS parity on exported model.json
+        run: node tests/test_js_parity.mjs
+
+      - name: Upload web directory artifact for GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+
+      - name: Commit updated metrics, plots, model.json & parity fixtures
+        id: commit_artifacts
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/metrics web/model.json tests/parity_fixtures.json
+          if git diff --cached --quiet; then
+            echo "No artifact changes to commit."
+          else
+            git commit -m "chore: update trained model.json, metrics & plots [skip ci]"
+            git push origin HEAD:main
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  deploy-pages:
+    needs: train-and-verify
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

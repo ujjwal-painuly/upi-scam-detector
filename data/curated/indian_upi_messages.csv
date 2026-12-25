@@ -1,0 +1,341 @@
+id,text,label,scam_type,language,source,is_synthetic,template_id
+upi_001,"Dear customer, aapka SBI KYC expire ho gaya hai. Aaj hi update karein warna account block ho jayega: http://bit.ly/sbi-kyc-demo",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_01
+upi_002,"Aapka HDFC bank account 24 ghante mein band ho jayega kyonki KYC pending hai. Turant link kholein http://tinyurl.com/hdfc-demo",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_01
+upi_003,"Urgent: Aapka ICICI KYC verify nahi hua hai. Account freeze se bachne ke liye abhi update karein: https://icici-update.invalid/kyc",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_02
+upi_004,"Alert! Axis Bank account hold pe hai. Re-KYC complete karein link pe click karke http://rekyc-axis.invalid/login",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_02
+upi_005,"Priya grahak aapka PAN card bank se link nahi hai. Aaj raat tak account block hoga. Link: http://pan-link-demo.invalid",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_03
+upi_006,"PAN update warning: Aapka Kotak khata suspend hone wala hai. 2 ghante mein PAN verify karein http://bit.ly/pan-verify-demo",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_03
+upi_007,"Aadhaar KYC pending hai bhai, aapka Paytm wallet aaj band ho jayega. Jaldi verify karo http://paytm-kyc.invalid",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_04
+upi_008,"PhonePe user alert: wallet KYC expired. Continue using UPI by completing KYC now http://phonepe-verify.invalid",1,kyc,english,curated_indian_upi_v1,true,kyc_04
+upi_009,"Dear user your YONO SBI account is blocked today. Update PAN card immediately at https://sbi-yono-demo.invalid/pan",1,kyc,english,curated_indian_upi_v1,true,kyc_05
+upi_010,"Your bank account has been suspended due to incomplete KYC. Click http://kyc-fix.invalid within 1 hour to reactivate.",1,kyc,english,curated_indian_upi_v1,true,kyc_05
+upi_011,"Notice: Your Google Pay merchant KYC is overdue. Verify details at http://gpay-kyc-demo.invalid or payments will stop.",1,kyc,english,curated_indian_upi_v1,true,kyc_06
+upi_012,"Important bank alert: Debit card and netbanking blocked. Re-submit KYC via http://bit.ly/bank-unblock-demo",1,kyc,english,curated_indian_upi_v1,true,kyc_06
+upi_013,"Aapka bank khata block kar diya gaya hai. Call karein 98XXXXXX01 aur apna KYC update karwayein.",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_07
+upi_014,"RBI ke naye niyam ke hisab se aapka KYC dobara zaroori hai. Sampark karein 97XXXXXX02 turant warna card band.",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_07
+upi_015,"Sir aapka account freeze ho raha hai jaldiiii KYC form bharein http://form-kyc-demo.invalid",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_08
+upi_016,"Pichli baar yaad dilaya tha par aapka KYC adhura hai. Abhi click karein warna Rs 5000 penalty lagegi http://bit.ly/kyc-pen-demo",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_08
+upi_017,"प्रिय ग्राहक, आपका बैंक खाता आज रात ब्लॉक हो जाएगा क्योंकि KYC अधूरा है। तुरंत अपडेट करें: http://kyc-hi-demo.invalid",1,kyc,hindi,curated_indian_upi_v1,true,kyc_09
+upi_018,"जरूरी सूचना: आपका पैन कार्ड खाते से लिंक नहीं है। खाता बंद होने से बचाने के लिए अभी लिंक खोलें http://bit.ly/pan-hi-demo",1,kyc,hindi,curated_indian_upi_v1,true,kyc_09
+upi_019,"आपका SBI योनो खाता सस्पेंड हो गया है। कृपया 2 घंटे में आधार KYC पूरा करें अन्यथा लेनदेन रुक जाएगा http://yono-hi.invalid",1,kyc,hindi,curated_indian_upi_v1,true,kyc_10
+upi_020,"अंतिम चेतावनी! आपका UPI खाता KYC न होने से बंद होने वाला है। अभी कॉल करें 98XXXXXX03",1,kyc,hindi,curated_indian_upi_v1,true,kyc_10
+upi_021,"PNB customer: aapka account dormant hone wala hai. Reactivate with KYC form: https://pnb-demo.invalid/update",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_11
+upi_022,"Canara Bank KYC verification mandatory today. Ignore karne par SMS aur UPI seva band ho jayegi http://canara-kyc.invalid",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_11
+upi_023,"Bank of Baroda: Your mobile banking access is restricted. Complete K.Y.C at http://bob-demo.invalid",1,kyc,english,curated_indian_upi_v1,true,kyc_12
+upi_024,"FINAL NOTICE: Account holder must verify Aadhaar and PAN before 6 PM to avoid permanent lock: http://tinyurl.com/kyc-final-demo",1,kyc,english,curated_indian_upi_v1,true,kyc_12
+upi_025,"Bhaiya aapka video KYC reject ho gaya hai. Is personal number 96XXXXXX04 pe WhatsApp karke document bhejo.",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_13
+upi_026,"Your UPI ID will expire tonight. Re-register KYC details immediately at http://upi-rekyc.invalid",1,kyc,english,curated_indian_upi_v1,true,kyc_13
+upi_027,"कृपया ध्यान दें: आपका डिजिटल वॉलेट आज बंद हो सकता है। अभी इस लिंक पर जाकर केवाईसी अपडेट करें http://wallet-hi.invalid",1,kyc,hindi,curated_indian_upi_v1,true,kyc_14
+upi_028,"Chetavni: Aapka netbanking password aur KYC dono expire hain. 30 minute mein verify karein http://netbank-demo.invalid",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_14
+upi_029,"Dear SBI user update your PAN details within 24 hrs or account will be blocked https://sbi-pan-fix.invalid",1,kyc,english,curated_indian_upi_v1,true,kyc_15
+upi_030,"Aapka credit card KYC hold pe chala gaya hai. Charges se bachne ke liye link kholein http://card-kyc-demo.invalid",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_15
+upi_031,"Badhai ho! Aapne KBC lucky draw mein Rs 25,00,000 jeete hain. Prize claim karne ke liye Rs 2500 registration fee bhejein.",1,lottery,hinglish,curated_indian_upi_v1,true,lot_01
+upi_032,"Congratulations! Aapka mobile number WhatsApp KBC lottery mein chuna gaya hai. Inaam Rs 10 lakh lene ke liye 98XXXXXX11 pe call karein.",1,lottery,hinglish,curated_indian_upi_v1,true,lot_01
+upi_033,"You have won Rs 5,00,000 in Flipkart anniversary lucky draw! Pay Rs 999 processing charge to claim: http://bit.ly/win-demo",1,lottery,english,curated_indian_upi_v1,true,lot_02
+upi_034,"Lucky Winner! Your phone number won an iPhone 16 Pro and ₹1,00,000 cash. Submit Rs 1499 delivery fee at http://prize-demo.invalid",1,lottery,english,curated_indian_upi_v1,true,lot_02
+upi_035,"Aapko Jio lucky draw mein 15 lakh ka inaam mila hai. Tax ke roop mein pehle Rs 3000 UPI karein manager 97XXXXXX12 ko.",1,lottery,hinglish,curated_indian_upi_v1,true,lot_03
+upi_036,"Aaj ka bumper prize aapke naam! 50,000/- jeetne ke liye pehle Rs 500 advance bhejo http://bumper-demo.invalid",1,lottery,hinglish,curated_indian_upi_v1,true,lot_03
+upi_037,"बधाई हो! आपने लॉटरी में ₹25,00,000 जीते हैं। इनाम पाने के लिए पहले ₹2000 प्रोसेसिंग फीस जमा करें। कॉल करें 98XXXXXX13",1,lottery,hindi,curated_indian_upi_v1,true,lot_04
+upi_038,"शुभकामनाएं! आपका नंबर कौन बनेगा करोड़पति विजेता चुना गया है। पैसे लेने के लिए इस लिंक पर क्लिक करें http://kbc-hi.invalid",1,lottery,hindi,curated_indian_upi_v1,true,lot_04
+upi_039,"Claim your Rs 7,50,000 Amazon festival mega prize right now! Advance GST fee Rs 1999 required. Contact 99XXXXXX14.",1,lottery,english,curated_indian_upi_v1,true,lot_05
+upi_040,"Bhai tujhe PhonePe scratch card mein ₹9,999 ka inaam laga hai. Claim karne ke liye 499/- pehle bhej http://scratch-demo.invalid",1,lottery,hinglish,curated_indian_upi_v1,true,lot_05
+upi_041,"Winner alert! International lottery board awarded you $50,000. Pay courier and release fee to receive funds.",1,lottery,english,curated_indian_upi_v1,true,lot_06
+upi_042,"Diwali bumper draw result: aap second winner hain, Rs 2 lakh cash aur bike jeeti. Verification fee Rs 1200 abhi UPI karein.",1,lottery,hinglish,curated_indian_upi_v1,true,lot_06
+upi_043,"Congratulations dear user, Google Pay lucky reward Rs 45,000 credited soon. Pay Rs 599 clearance charge http://gpay-win.invalid",1,lottery,hinglish,curated_indian_upi_v1,true,lot_07
+upi_044,"आज ही ₹5 लाख का इनाम जीतें! केवल ₹499 एंट्री शुल्क भरें और तुरंत राशि पाएं: http://inaam-hi.invalid",1,lottery,hindi,curated_indian_upi_v1,true,lot_07
+upi_045,"Free scooter lucky winner announcement! Call prize manager at 91-96XXXXXX15 and deposit Rs 3500 insurance fee.",1,lottery,english,curated_indian_upi_v1,true,lot_08
+upi_046,"Mubarak ho aapka SIM lucky draw mein pass hua hai! Inaam 12 lakh ke liye abhi bank details aur Rs 1500 bhejein.",1,lottery,hinglish,curated_indian_upi_v1,true,lot_08
+upi_047,"Special offer: You won 20000 cashback points! Pay Rs 250 handling charge to convert points into bank cash.",1,lottery,english,curated_indian_upi_v1,true,lot_09
+upi_048,"KBC head office Mumbai se bol rahe hain, aapka lottery cheque ready hai. Pehle Rs 2100 security deposit karo.",1,lottery,hinglish,curated_indian_upi_v1,true,lot_09
+upi_049,"Aapka coupon code WINNER2026 Rs 1,50,000 jeet chuka hai. Release charge Rs 899 is link pe bharo http://coupon-win.invalid",1,lottery,hinglish,curated_indian_upi_v1,true,lot_10
+upi_050,"लकी ड्रॉ में आपका नाम निकला है। ₹10 लाख का चेक प्राप्त करने के लिए अभी ₹1500 जमा करें।",1,lottery,hindi,curated_indian_upi_v1,true,lot_10
+upi_051,"Ghar baithe roz Rs 3000 se Rs 5000 kamayein! YouTube video like karne ki part-time job. Registration fee Rs 499: http://job-demo.invalid",1,job,hinglish,curated_indian_upi_v1,true,job_01
+upi_052,"Work from home opportunity: daily income ₹4000 guaranteed, no experience needed. Join Telegram and pay Rs 500 joining fee.",1,job,english,curated_indian_upi_v1,true,job_01
+upi_053,"Amazon part-time hiring! Roz 1 ghanta kaam karke Rs 2500 kamai. Abhi WhatsApp karein 98XXXXXX21, training fee Rs 999.",1,job,hinglish,curated_indian_upi_v1,true,job_02
+upi_054,"Urgent vacancy for data entry work from home. Salary Rs 35,000 per month. Deposit Rs 1500 refundable registration charge first.",1,job,english,curated_indian_upi_v1,true,job_02
+upi_055,"Google Maps review rate karke har din Rs 2000 kamao! Task unlock karne ke liye pehle Rs 1000 prepaid recharge karo.",1,job,hinglish,curated_indian_upi_v1,true,job_03
+upi_056,"Earn Rs 8000 daily by rating hotels online. Complete prepaid task deposit of Rs 2000 to withdraw Rs 12000 profit!",1,job,english,curated_indian_upi_v1,true,job_03
+upi_057,"घर बैठे मोबाइल से रोज ₹3000 कमाएं! कोई अनुभव नहीं चाहिए। रजिस्ट्रेशन फीस ₹500 जमा करें: http://wfh-hi.invalid",1,job,hindi,curated_indian_upi_v1,true,job_04
+upi_058,"पार्ट टाइम जॉब: वीडियो लाइक और सब्सक्राइब करके हर महीने ₹45,000 कमाएं। तुरंत व्हाट्सएप करें 97XXXXXX22।",1,job,hindi,curated_indian_upi_v1,true,job_04
+upi_059,"Flipkart warehouse helper job selected! Offer letter lene ke liye Rs 1999 uniform aur ID card fee UPI karein.",1,job,hinglish,curated_indian_upi_v1,true,job_05
+upi_060,"You are shortlisted for TCS work from home job. Pay Rs 2500 laptop security deposit before interview link is sent.",1,job,english,curated_indian_upi_v1,true,job_05
+upi_061,"Telegram group join karo aur roz 5000 kamai pao! VIP task level ke liye pehle Rs 3000 bhejna hoga.",1,job,hinglish,curated_indian_upi_v1,true,job_06
+upi_062,"Part time mobile typing job! Mahine ka Rs 40,000 pakka. Form submit charge Rs 350 link: http://typing-job.invalid",1,job,hinglish,curated_indian_upi_v1,true,job_06
+upi_063,"Airport ground staff direct joining without exam! Salary 55k. Pay Rs 4500 medical and file charge to HR 96XXXXXX23.",1,job,english,curated_indian_upi_v1,true,job_07
+upi_064,"Instagram reels like karo aur turant Rs 150 per task pao. Salary nikalne ke liye Rs 1200 commission deposit karein.",1,job,hinglish,curated_indian_upi_v1,true,job_07
+upi_065,"सरकारी नौकरी पक्की, बिना परीक्षा सीधी भर्ती! आवेदन शुल्क ₹1500 इस व्यक्तिगत नंबर पर भेजें 99XXXXXX24।",1,job,hindi,curated_indian_upi_v1,true,job_08
+upi_066,"Simple SMS sending job from mobile! Earn Rs 1000 daily. Registration charge only Rs 300, contact 98XXXXXX25.",1,job,english,curated_indian_upi_v1,true,job_08
+upi_067,"Meesho reseller VIP manager job: guaranteed ₹50,000/month. Pehle Rs 799 account activation fee do.",1,job,hinglish,curated_indian_upi_v1,true,job_09
+upi_068,"Direct HR selection alert! Send Rs 1000 refundable verification fee via UPI to unlock your joining letter today.",1,job,english,curated_indian_upi_v1,true,job_09
+upi_069,"Turant personal loan Rs 2,00,000 approved bina CIBIL score ke! Processing fee Rs 1999 abhi bhejein: http://loan-demo.invalid",1,loan,hinglish,curated_indian_upi_v1,true,loan_01
+upi_070,"Instant loan ₹5,00,000 approved in 5 minutes! No documents needed. Pay Rs 2499 file charge to disburse amount now.",1,loan,english,curated_indian_upi_v1,true,loan_01
+upi_071,"Aapka pre-approved mudra loan Rs 3 lakh ready hai. Insurance charge Rs 1800 UPI karein 98XXXXXX31 pe turant disbursal ke liye.",1,loan,hinglish,curated_indian_upi_v1,true,loan_02
+upi_072,"PM Mudra Yojana loan Rs 10 lakh sanction hua hai! 1% advance processing fee Rs 1500 jama karke paisa pao.",1,loan,hinglish,curated_indian_upi_v1,true,loan_02
+upi_073,"Urgent cash needed? Download our fast loan APK and get ₹50,000 in 2 mins with zero paperwork: http://fastloan-apk.invalid",1,loan,english,curated_indian_upi_v1,true,loan_03
+upi_074,"Bina income proof aur bina bank visit ke Rs 1,00,000 loan turant milega. Processing charge Rs 999 pehle bhejein.",1,loan,hinglish,curated_indian_upi_v1,true,loan_03
+upi_075,"तुरंत पर्सनल लोन ₹3,00,000 मंजूर! बिना किसी कागज के 10 मिनट में खाते में। प्रोसेसिंग फीस ₹1999 अभी भेजें 97XXXXXX32",1,loan,hindi,curated_indian_upi_v1,true,loan_04
+upi_076,"आपका मुद्रा लोन ₹5 लाख पास हो गया है। पैसे निकालने के लिए पहले ₹2500 फाइल चार्ज जमा करें: http://mudra-hi.invalid",1,loan,hindi,curated_indian_upi_v1,true,loan_04
+upi_077,"Low interest 2% personal loan approved for you! Pay Rs 1200 agreement fee before bank transfer: http://bit.ly/loan-agree-demo",1,loan,english,curated_indian_upi_v1,true,loan_05
+upi_078,"Bad credit? No problem! Guaranteed ₹4 lakh instant loan. Deposit Rs 3000 refundable GST fee to manager.",1,loan,english,curated_indian_upi_v1,true,loan_05
+upi_079,"Aapka EMI waive karne ke liye aur naya Rs 50,000 top-up loan ke liye aaj hi Rs 799 verification fee bhejein.",1,loan,hinglish,curated_indian_upi_v1,true,loan_06
+upi_080,"Dhani instant credit limit ₹2,50,000 unlocked! Activate fast by paying Rs 1499 clearance charge http://dhani-demo.invalid",1,loan,hinglish,curated_indian_upi_v1,true,loan_06
+upi_081,"Aadhaar card pe Rs 75,000 instant loan 0% interest. Sirf Rs 699 processing fee bhejo 96XXXXXX33 pe.",1,loan,hinglish,curated_indian_upi_v1,true,loan_07
+upi_082,"Your business loan of ₹10,00,000 is sanctioned. Send Rs 4999 stamp duty via UPI to release funds immediately.",1,loan,english,curated_indian_upi_v1,true,loan_07
+upi_083,"बिजनेस के लिए ₹2 लाख का तुरंत लोन। कम ब्याज, केवल आधार से। प्रोसेसिंग चार्ज ₹999 पहले दें।",1,loan,hindi,curated_indian_upi_v1,true,loan_08
+upi_084,"Quick Cash Loan Approved! Install CashKing.apk from http://cashking-demo.invalid and grant contacts permission for transfer.",1,loan,english,curated_indian_upi_v1,true,loan_08
+upi_085,"Sir aapka loan reject ho jayega agar 1 ghante mein Rs 1600 NOC charge nahi bhara. Call 99XXXXXX34.",1,loan,hinglish,curated_indian_upi_v1,true,loan_09
+upi_086,"Pre-approved credit card limit ₹3 lakh with Rs 50,000 instant cash. Activation fee Rs 999 today: http://cc-cash-demo.invalid",1,loan,english,curated_indian_upi_v1,true,loan_09
+upi_087,"Dear consumer, aapki bijli aaj raat 9:30 baje kat di jayegi kyunki pichla bill update nahi hua. Turant bijli adhikari 98XXXXXX41 se sampark karein.",1,electricity,hinglish,curated_indian_upi_v1,true,elec_01
+upi_088,"Urgent: Aaj raat 8:30 baje aapka electricity connection disconnect ho jayega. Bill update karne ke liye call karein 97XXXXXX42.",1,electricity,hinglish,curated_indian_upi_v1,true,elec_01
+upi_089,"Dear customer your electricity power will be disconnected tonight at 9.30 pm from electricity office as previous month bill was not updated. Call 96XXXXXX43.",1,electricity,english,curated_indian_upi_v1,true,elec_02
+upi_090,"Electricity Board Notice: Power supply will be cut tonight due to unpaid bill Rs 1840. Immediately contact officer at 99XXXXXX44.",1,electricity,english,curated_indian_upi_v1,true,elec_02
+upi_091,"प्रिय उपभोक्ता, पिछले महीने का बिजली बिल अपडेट न होने के कारण आज रात 9:30 बजे आपकी बिजली काट दी जाएगी। तुरंत संपर्क करें 98XXXXXX45।",1,electricity,hindi,curated_indian_upi_v1,true,elec_03
+upi_092,"चेतावनी: बकाया बिजली बिल की वजह से आज आपका कनेक्शन कट जाएगा। बिल अपडेट के लिए अभी कॉल करें 97XXXXXX46।",1,electricity,hindi,curated_indian_upi_v1,true,elec_03
+upi_093,"UPCL alert: pichhle mahine ka bill pending hai, aaj raat light kat jayegi. Online payment ke liye ye APK install karein http://upcl-apk.invalid",1,electricity,hinglish,curated_indian_upi_v1,true,elec_04
+upi_094,"BSES power disconnect warning! Meter offline ho jayega 10 PM pe. QuickBill app download karo http://bses-bill.invalid ya call 98XXXXXX47.",1,electricity,hinglish,curated_indian_upi_v1,true,elec_04
+upi_095,"Tata Power consumer: bill not updated on server. Download QuickSupport APK to verify bill payment before tonight power cut.",1,electricity,english,curated_indian_upi_v1,true,elec_05
+upi_096,"MSEDCL urgent notice: your home electricity will be shut off tonight. Pay Rs 12 token fee via http://bit.ly/elec-token-demo to update bill.",1,electricity,english,curated_indian_upi_v1,true,elec_05
+upi_097,"Bijli vibhag se antim soochna: aapka Rs 2400 bill system mein nahi dikh raha. Aaj hi 96XXXXXX48 pe phone karke update karwayein.",1,electricity,hinglish,curated_indian_upi_v1,true,elec_06
+upi_098,"Aapke smart meter ka connection 2 ghante mein cut hoga! Rs 10 verification charge bharein http://smartmeter-demo.invalid",1,electricity,hinglish,curated_indian_upi_v1,true,elec_06
+upi_099,"DISCOM Alert: Your electricity meter will be blocked tonight at 10:00 PM. Call electricity officer 98XXXXXX49 immediately.",1,electricity,english,curated_indian_upi_v1,true,elec_07
+upi_100,"आपका बिजली मीटर आज रात बंद हो जाएगा। कृपया इस नंबर 99XXXXXX50 पर संपर्क करें और तुरंत बिल अपडेट करें।",1,electricity,hindi,curated_indian_upi_v1,true,elec_07
+upi_101,"Power department: last chance before disconnection! Install BillUpdate.apk from http://elec-apk.invalid and enter card details.",1,electricity,english,curated_indian_upi_v1,true,elec_08
+upi_102,"Bhaiya bijli board office se bol raha hoon, aapka bill fail dikha raha hai. Aaj raat cut se bachne ke liye 97XXXXXX51 pe call karo.",1,electricity,hinglish,curated_indian_upi_v1,true,elec_08
+upi_103,"GAS connection warning: Indane gas bill pending hai, supply band hogi. Call gas officer 98XXXXXX52 ya link kholein http://gas-demo.invalid",1,electricity,hinglish,curated_indian_upi_v1,true,elec_09
+upi_104,"CESC electricity alert: pending dues Rs 1350. Contact billing officer on WhatsApp 96XXXXXX53 to stop disconnection tonight.",1,electricity,english,curated_indian_upi_v1,true,elec_09
+upi_105,"Sorry sir, galti se aapke account mein Rs 10,000 bhej diye hain. Please wapas is UPI number 98XXXXXX61 pe bhej do.",1,refund,hinglish,curated_indian_upi_v1,true,ref_01
+upi_106,"Bhaiya mere bete ki hospital fees galti se aapke Google Pay pe chali gayi Rs 5,000. Turant is link pe return kar do.",1,refund,hinglish,curated_indian_upi_v1,true,ref_01
+upi_107,"I accidentally transferred Rs 4,500 to your PhonePe number instead of my friend. Please send it back to 97XXXXXX62 urgently.",1,refund,english,curated_indian_upi_v1,true,ref_02
+upi_108,"Credited ₹8,000 by mistake to your account. Kindly approve the refund collect request and enter UPI PIN to return.",1,refund,english,curated_indian_upi_v1,true,ref_02
+upi_109,"माफ कीजिए, गलती से आपके नंबर पर ₹15,000 भेज दिए हैं। कृपया तुरंत इस नए नंबर 98XXXXXX63 पर वापस भेज दें।",1,refund,hindi,curated_indian_upi_v1,true,ref_03
+upi_110,"आपका पेटीएम रिफंड ₹2,500 तैयार है। रिफंड लेने के लिए इस लिंक पर क्लिक करें और पिन डालें http://refund-hi.invalid",1,refund,hindi,curated_indian_upi_v1,true,ref_03
+upi_111,"Amazon refund alert: Aapka Rs 1,999 refund pending hai. Account mein paisa lene ke liye link kholein aur UPI PIN daalo http://amz-ref.invalid",1,refund,hinglish,curated_indian_upi_v1,true,ref_04
+upi_112,"Flipkart cashback Rs 1,299 approve ho gaya hai. Refund lene ke liye apna collect request accept karke PIN daalein.",1,refund,hinglish,curated_indian_upi_v1,true,ref_04
+upi_113,"Your Income Tax refund of Rs 18,450 is approved! Claim refund now via http://bit.ly/it-refund-demo",1,refund,english,curated_indian_upi_v1,true,ref_05
+upi_114,"IRCTC cancelled ticket refund Rs 890 pending. Verify debit card details and UPI PIN here: http://irctc-ref-demo.invalid",1,refund,english,curated_indian_upi_v1,true,ref_05
+upi_115,"OLX buyer alert: maine Rs 12,000 bhej diya hai, QR code scan karke aur UPI PIN daal kar paisa apne account mein lo.",1,refund,hinglish,curated_indian_upi_v1,true,ref_06
+upi_116,"Sir main army officer hoon, aapka saman kharid liya hai. Rs 15,000 receive karne ke liye ye QR code scan karein aur PIN enter karein.",1,refund,hinglish,curated_indian_upi_v1,true,ref_06
+upi_117,"Failed UPI payment refund of ₹3,200 is stuck. Call NPCI helpline 96XXXXXX64 and share debit card details to claim.",1,refund,english,curated_indian_upi_v1,true,ref_07
+upi_118,"PhonePe pe aapka Rs 500 ka cashback request aaya hai. Paisa lene ke liye Pay dabao aur PIN daalo.",1,refund,hinglish,curated_indian_upi_v1,true,ref_07
+upi_119,"ग्राहक सेवा: आपका ₹1,499 का ऑर्डर रिफंड अटका है। पैसे प्राप्त करने के लिए QR कोड स्कैन करें और पिन डालें।",1,refund,hindi,curated_indian_upi_v1,true,ref_08
+upi_120,"Zomato refund department: Rs 650 double payment refund ready. Click http://zomato-ref.invalid and enter card CVV.",1,refund,english,curated_indian_upi_v1,true,ref_08
+upi_121,"Dear customer, income tax excess payment Rs 11,200 milega. Claim link http://tax-ref-demo.invalid aaj hi verify karein.",1,refund,hinglish,curated_indian_upi_v1,true,ref_09
+upi_122,"Galti se Rs 20,000 aapke UPI pe aa gaya hai, SMS check mat karo bas screenshot dekh lo aur Rs 20,000 wapas bhejo.",1,refund,hinglish,curated_indian_upi_v1,true,ref_09
+upi_123,"Double debit alert: Rs 2,999 deducted twice from account. Claim instant reversal by accepting collect request and entering PIN.",1,refund,english,curated_indian_upi_v1,true,ref_10
+upi_124,"Aapke LIC policy ka bonus refund Rs 22,000 release ho raha hai. Processing charge Rs 1000 bhejein ya 99XXXXXX65 pe call karein.",1,refund,hinglish,curated_indian_upi_v1,true,ref_10
+upi_125,"Sir aapke number pe ek 6 digit OTP gaya hai, KYC complete karne ke liye jaldi bata do.",1,otp,hinglish,curated_indian_upi_v1,true,otp_01
+upi_126,"Main bank head office se bol raha hoon. Verification ke liye apna OTP aur debit card CVV abhi share karein.",1,otp,hinglish,curated_indian_upi_v1,true,otp_01
+upi_127,"Urgent! Share your 6-digit OTP immediately to stop an unauthorized debit of Rs 19,500 from your bank account.",1,otp,english,curated_indian_upi_v1,true,otp_02
+upi_128,"Card security team calling: please tell us the OTP and expiry date sent to your phone to cancel the fraud transaction.",1,otp,english,curated_indian_upi_v1,true,otp_02
+upi_129,"Paisa lene ke liye UPI PIN daalo! Maine Rs 3,000 bhej diye hain, accept karke apna PIN enter karo.",1,otp,hinglish,curated_indian_upi_v1,true,otp_03
+upi_130,"Receive money ₹5,000 directly into bank! Open Google Pay collect request and enter your UPI PIN to accept funds.",1,otp,english,curated_indian_upi_v1,true,otp_03
+upi_131,"सर कृपया अपने फोन पर आया हुआ OTP मुझे बता दीजिए ताकि आपका कार्ड अनब्लॉक हो सके।",1,otp,hindi,curated_indian_upi_v1,true,otp_04
+upi_132,"पैसे लेने के लिए अपना UPI पिन डालें और रिक्वेस्ट स्वीकार करें। आपके खाते में ₹4,000 आ जाएंगे।",1,otp,hindi,curated_indian_upi_v1,true,otp_04
+upi_133,"Bhai galti se tera number daal diya login mein, ek 6 digit OTP aaya hoga jaldi forward kar de.",1,otp,hinglish,curated_indian_upi_v1,true,otp_05
+upi_134,"Hi this is courier executive, please share OTP sent to your mobile to reschedule parcel delivery today.",1,otp,english,curated_indian_upi_v1,true,otp_05
+upi_135,"Customer care se bol raha hoon. Aapka WhatsApp hack ho sakta hai, verify karne ke liye 6 digit code bhejo.",1,otp,hinglish,curated_indian_upi_v1,true,otp_06
+upi_136,"Please send your O T P to 98XXXXXX71 now to unlock your blocked netbanking account.",1,otp,english,curated_indian_upi_v1,true,otp_06
+upi_137,"0TP bhejo turant warna account se paise cut ho jayenge. Bank verification call: 97XXXXXX72",1,otp,hinglish,curated_indian_upi_v1,true,otp_07
+upi_138,"Sir aapka credit card reward point redeem karne ke liye card number CVV aur 0TP bataiye.",1,otp,hinglish,curated_indian_upi_v1,true,otp_07
+upi_139,"Enter your MPIN and card CVV at http://verify-mpin.invalid to claim pending Rs 2000 cashback.",1,otp,english,curated_indian_upi_v1,true,otp_08
+upi_140,"Aapka card expire ho raha hai, naya card lene ke liye apna PIN aur OTP is form mein bharein http://card-pin-demo.invalid",1,otp,hinglish,curated_indian_upi_v1,true,otp_08
+upi_141,"Bhaiya payment confirm karne ke liye Paytm password aur OTP de do abhi 2 minute mein.",1,otp,hinglish,curated_indian_upi_v1,true,otp_09
+upi_142,"Bank manager here. Tell me your UPI P1N and 6-digit verification code so we can credit Rs 10,000 bonus.",1,otp,english,curated_indian_upi_v1,true,otp_09
+upi_143,"खाता सुरक्षित करने के लिए तुरंत अपना ओटीपी और एटीएम पिन 96XXXXXX73 पर भेजें।",1,otp,hindi,curated_indian_upi_v1,true,otp_10
+upi_144,"अपना सीवीवी और 6 अंकों का कोड बताएं तभी आपके बैंक में रिफंड ट्रांसफर होगा।",1,otp,hindi,curated_indian_upi_v1,true,otp_10
+upi_145,"OLX customer: aapke ₹7,500 receive karne ke liye collect notification mein PIN daalna hoga. Jaldi accept karein.",1,otp,hinglish,curated_indian_upi_v1,true,otp_11
+upi_146,"Dear user share netbanking login password and OTP with agent 99XXXXXX74 to stop unauthorized transfer.",1,otp,english,curated_indian_upi_v1,true,otp_11
+upi_147,"Hello sir, maine ₹2,000 send kiya hai. Claim button daba ke apna secret UPI PIN daalo.",1,otp,hinglish,curated_indian_upi_v1,true,otp_12
+upi_148,"Urgent OTP request: forward the SMS code received right now to cancel Rs 45,000 credit card transaction.",1,otp,english,curated_indian_upi_v1,true,otp_12
+upi_149,"Sir SIM upgrade karne ke liye 5G verification OTP bata dein warna 24 ghante mein number band hoga.",1,otp,hinglish,curated_indian_upi_v1,true,otp_13
+upi_150,"Please verify your debit card PIN by replying with the 4-digit PIN and expiry date to activate international usage.",1,otp,english,curated_indian_upi_v1,true,otp_13
+upi_151,"Aapke naam pe cyber crime digital arrest warrant jaari hua hai! Turant CBI officer 98XXXXXX81 ko video call karein aur Rs 50,000 security deposit bhejein.",1,other,hinglish,curated_indian_upi_v1,true,oth_01
+upi_152,"CBI / Mumbai Police Notice: Illegal parcel found under your Aadhaar. Avoid digital arrest by transferring verification bond to escrow account.",1,other,english,curated_indian_upi_v1,true,oth_01
+upi_153,"India Post Alert: Aapka parcel incomplete address ki wajah se ruk gaya hai. Update karein warna return hoga: http://indpost-demo.invalid",1,other,hinglish,curated_indian_upi_v1,true,oth_02
+upi_154,"FedEx Customs Alert: Your package is held with illegal items. Pay Rs 25,000 clearance fee or face legal action. Call 97XXXXXX82.",1,other,english,curated_indian_upi_v1,true,oth_02
+upi_155,"TRAI final notice: Aapke mobile number se galat calls ki complaint hai. 2 ghante mein SIM block ho jayega. Press 1 ya call 96XXXXXX83.",1,other,hinglish,curated_indian_upi_v1,true,oth_03
+upi_156,"Telecom Department warning: All mobile numbers linked to your Aadhaar will be disconnected today. Contact 99XXXXXX84 immediately.",1,other,english,curated_indian_upi_v1,true,oth_03
+upi_157,"VIP stock market Telegram group join karo! Roz 20% guaranteed return. Pehle Rs 10,000 invest karo aur profit double dekho.",1,other,hinglish,curated_indian_upi_v1,true,oth_04
+upi_158,"Crypto trading double money offer! Invest Rs 5,000 today and withdraw Rs 25,000 in 24 hours: http://crypto-double.invalid",1,other,english,curated_indian_upi_v1,true,oth_04
+upi_159,"Traffic e-Challan pending Rs 1000! Gaadi number pe challan hai, court case se bachne ke liye ye APK download karo http://echallan-apk.invalid",1,other,hinglish,curated_indian_upi_v1,true,oth_05
+upi_160,"Parivahan eChallan Notice: Unpaid fine Rs 500. Install mParivahan_pay.apk from http://challan-demo.invalid to pay immediately.",1,other,english,curated_indian_upi_v1,true,oth_05
+upi_161,"Shadi ka card dekho bhai! Is link se app install karke photo kholo: http://wedding-card-apk.invalid",1,other,hinglish,curated_indian_upi_v1,true,oth_06
+upi_162,"PM Kisan Samman Nidhi Rs 6,000 milega! List mein naam dekhne ke liye PMKisan.apk install karein http://pmkisan-apk.invalid",1,other,hinglish,curated_indian_upi_v1,true,oth_06
+upi_163,"Papa mera phone kho gaya hai, ye mera naya number hai. Bahut urgent hai, hospital ke liye Rs 15,000 abhi UPI kar do 98XXXXXX85 pe.",1,other,hinglish,curated_indian_upi_v1,true,oth_07
+upi_164,"Mom I broke my phone and lost my wallet. Please urgently GPay Rs 12,000 to my friend's number 97XXXXXX86, don't call right now.",1,other,english,curated_indian_upi_v1,true,oth_07
+upi_165,"FASTag blacklisted warning! Recharge now or double toll penalty: http://fastag-pay-demo.invalid",1,other,english,curated_indian_upi_v1,true,oth_08
+upi_166,"Sir AnyDesk ya TeamViewer app play store se download karke 9 digit code batao, aapka problem 2 minute mein solve hoga.",1,other,hinglish,curated_indian_upi_v1,true,oth_08
+upi_167,"सूचना: आपके नाम से एक गैर-कानूनी पार्सल पकड़ा गया है। डिजिटल अरेस्ट से बचने के लिए तुरंत पुलिस अधिकारी 98XXXXXX87 को कॉल करें।",1,other,hindi,curated_indian_upi_v1,true,oth_09
+upi_168,"आपका ट्रैफिक ई-चालान ₹1000 बकाया है। भुगतान के लिए यह ऐप इंस्टॉल करें: http://challan-hi.invalid",1,other,hindi,curated_indian_upi_v1,true,oth_09
+upi_169,"Dear customer download RustDesk remote support app from link to fix your blocked bank account: http://remote-fix.invalid",1,other,english,curated_indian_upi_v1,true,oth_10
+upi_170,"Free Government laptop yojana 2026! Apna naam register karne ke liye Rs 299 form fee UPI karein http://laptop-demo.invalid",1,other,hinglish,curated_indian_upi_v1,true,oth_10
+upi_171,"HDFC Bank: Rs. 500.00 debited from A/c **1234 on 26-12-26 via UPI to SWIGGY. Ref No 436120987654. Not you? Call 1800-202-6161.",0,none,english,curated_indian_upi_v1,true,safe_bank_01
+upi_172,"ICICI Bank Acct XX4567 debited for Rs 1,250.00 on 25-Dec-26; ZOMATO credited. UPI:436011223344. Call 18001080 to dispute.",0,none,english,curated_indian_upi_v1,true,safe_bank_01
+upi_173,"SBI: Rs 2,500.00 credited to your A/c XXXXX6789 by IMPS ref 601234567890 on 24Dec26. Available balance: Rs 14,320.50.",0,none,english,curated_indian_upi_v1,true,safe_bank_02
+upi_174,"Axis Bank: INR 15,000.00 credited to A/c XX8901 towards salary for Dec 2026. Check balance in Axis Mobile App.",0,none,english,curated_indian_upi_v1,true,safe_bank_02
+upi_175,"Kotak Bank: Sent Rs.320.00 from A/c X4321 to CHAI POINT via UPI Ref 435998877665. Available bal Rs 5,410.00.",0,none,english,curated_indian_upi_v1,true,safe_bank_03
+upi_176,"Your a/c XX3210 is debited by Rs 199.00 on 23-12-26 for Jio recharge. UPI Ref No 435887766554. -PNB",0,none,english,curated_indian_upi_v1,true,safe_bank_03
+upi_177,"Paid Rs 140 to Metro Rail using PhonePe UPI. Transaction ID T261225101122. View receipt in the PhonePe app.",0,none,english,curated_indian_upi_v1,true,safe_bank_04
+upi_178,"Rs 750.00 received from RAHUL via Google Pay UPI. Updated balance is available in your bank app.",0,none,english,curated_indian_upi_v1,true,safe_bank_04
+upi_179,"Your bank statement for November 2026 is now available in your official netbanking portal. Do not trust SMS links.",0,none,english,curated_indian_upi_v1,true,safe_bank_05
+upi_180,"Reminder: Your credit card bill of Rs 4,210 is due on 05-Jan-2027. Please pay via your official bank app.",0,none,english,curated_indian_upi_v1,true,safe_bank_05
+upi_181,"Aapke khate XX5678 se Rs 450.00 UPI dwara kat gaye hain. Agar aapne nahi kiya toh bank ke official helpline par call karein.",0,none,hinglish,curated_indian_upi_v1,true,safe_bank_06
+upi_182,"HDFC Bank: Aapke account mein Rs 1,000.00 jama hue hain. UPI Ref 435512345678. Check balance in official app.",0,none,hinglish,curated_indian_upi_v1,true,safe_bank_06
+upi_183,"आपके खाते XX1234 से UPI द्वारा ₹650.00 डेबिट हुए हैं। यदि आपने यह लेनदेन नहीं किया है तो बैंक के आधिकारिक नंबर पर संपर्क करें।",0,none,hindi,curated_indian_upi_v1,true,safe_bank_07
+upi_184,"एसबीआई: आपके खाते XX4321 में ₹3,000.00 जमा किए गए हैं। शेष राशि आधिकारिक ऐप में देखें।",0,none,hindi,curated_indian_upi_v1,true,safe_bank_07
+upi_185,"482910 is your OTP for login to your bank app. Valid for 5 minutes. Do NOT share OTP with anyone, even bank staff.",0,none,english,curated_indian_upi_v1,true,safe_otp_01
+upi_186,"Your one-time password (OTP) is 739104 for Rs 499.00 transaction at Amazon. Never share your OTP, PIN or CVV with anyone.",0,none,english,curated_indian_upi_v1,true,safe_otp_01
+upi_187,"Aapka OTP 518293 hai. Ye OTP kisi ko mat batana. Bank kabhi bhi phone ya SMS pe OTP nahi maangta.",0,none,hinglish,curated_indian_upi_v1,true,safe_otp_02
+upi_188,"OTP 904512 aapke login request ke liye hai. Kripya ye OTP kisi ke saath share na karein. Valid for 10 mins.",0,none,hinglish,curated_indian_upi_v1,true,safe_otp_02
+upi_189,"आपका OTP 612845 है। यह 5 मिनट के लिए मान्य है। कृपया अपना OTP किसी को न बताएं। बैंक कभी भी OTP नहीं मांगता।",0,none,hindi,curated_indian_upi_v1,true,safe_otp_03
+upi_190,"लॉगिन के लिए आपका ओटीपी 338901 है। सुरक्षा कारणों से इसे किसी के साथ साझा न करें।",0,none,hindi,curated_indian_upi_v1,true,safe_otp_03
+upi_191,"641209 is your verification code for IRCTC booking. Do not share this code with anybody.",0,none,english,curated_indian_upi_v1,true,safe_otp_04
+upi_192,"Use 219843 as your UPI app registration OTP. Warning: Never share OTP or enter UPI PIN to receive money.",0,none,english,curated_indian_upi_v1,true,safe_otp_04
+upi_193,"Swiggy login OTP is 445120. Please do not share it with anyone for your account safety.",0,none,english,curated_indian_upi_v1,true,safe_otp_05
+upi_194,"Delivery OTP for your Flipkart order is 8831. Share it ONLY with the delivery partner when receiving your parcel.",0,none,english,curated_indian_upi_v1,true,safe_otp_05
+upi_195,"Bhaiya aapka UPI PIN ya OTP kisi ko mat dena, paisa lene ke liye PIN kabhi nahi lagta.",0,none,hinglish,curated_indian_upi_v1,true,safe_otp_06
+upi_196,"Suraksha sujhav: Kisi bhi anjaan link par click na karein aur apna CVV, PIN ya password kabhi share na karein.",0,none,hinglish,curated_indian_upi_v1,true,safe_otp_06
+upi_197,"UPI safety tip: Banks never ask for your OTP, ATM PIN, or netbanking password over call, SMS, or WhatsApp.",0,none,english,curated_indian_upi_v1,true,safe_otp_07
+upi_198,"Aapke Aadhaar authentication ke liye OTP 772341 bheja gaya hai. Ise kisi ke bhi saath share mat karein.",0,none,hinglish,curated_indian_upi_v1,true,safe_otp_07
+upi_199,"Bhai kal subah library milte hain, DSA ke DP questions saath mein practice karenge.",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_01
+upi_200,"Yaar aaj lecture cancel ho gaya hai, notes WhatsApp pe bhej dena shaam ko.",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_01
+upi_201,"Bhai 500 bhej de chai aur dinner ka split banta hai, main kal lauta dunga.",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_02
+upi_202,"Papa main station pahunch gaya hoon, train 20 minute late hai. Chinta mat karo.",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_02
+upi_203,"Mummy ghar aake khaana khaunga, aaj office se thoda late niklunga.",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_03
+upi_204,"Bro cricket match dekh raha hai kya? India ko last 2 over mein 24 run chahiye!",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_03
+upi_205,"Aaj mausam mast hai Dehradun mein, shaam ko chai peene chalte hain?",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_04
+upi_206,"Happy birthday bhai! Party kab de raha hai?",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_04
+upi_207,"Exam ka result aa gaya website pe, mera pass ho gaya sab subjects mein.",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_05
+upi_208,"Rent ka hisaab ho gaya, Rs 4500 room ka maine landlord ko de diya hai.",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_05
+upi_209,"Kal interview hai 11 baje, resume print karwana mat bhulna.",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_06
+upi_210,"Chalo milte hain canteen mein 1 baje, assignment discuss karna hai.",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_06
+upi_211,"Good morning! Can we move our sprint sync to 3 PM today?",0,none,english,curated_indian_upi_v1,true,safe_chat_07
+upi_212,"Thanks for sending the PR review comments. I will push the updated commit by evening.",0,none,english,curated_indian_upi_v1,true,safe_chat_07
+upi_213,"I reached home safely. Let's catch up over coffee this weekend.",0,none,english,curated_indian_upi_v1,true,safe_chat_08
+upi_214,"Please bring your laptop charger to college tomorrow, mine stopped working.",0,none,english,curated_indian_upi_v1,true,safe_chat_08
+upi_215,"Dinner is ready, come down in 10 minutes before it gets cold.",0,none,english,curated_indian_upi_v1,true,safe_chat_09
+upi_216,"Just booked the train tickets for Friday evening. PNR details are in the IRCTC app.",0,none,english,curated_indian_upi_v1,true,safe_chat_09
+upi_217,"भाई आज शाम को मिलते हैं, चाय पीने चलेंगे और पढ़ाई की बात करेंगे।",0,none,hindi,curated_indian_upi_v1,true,safe_chat_10
+upi_218,"मम्मी मैं सुरक्षित घर पहुंच गया हूं, कल सुबह बात करूंगा।",0,none,hindi,curated_indian_upi_v1,true,safe_chat_10
+upi_219,"कल कॉलेज की छुट्टी है, हम सब सोमवार को मिलेंगे।",0,none,hindi,curated_indian_upi_v1,true,safe_chat_11
+upi_220,"कृपया कल समय पर पहुंच जाना, सुबह 10 बजे मीटिंग शुरू होगी।",0,none,hindi,curated_indian_upi_v1,true,safe_chat_11
+upi_221,"धन्यवाद भाई, कल का काम समय पर पूरा हो गया।",0,none,hindi,curated_indian_upi_v1,true,safe_chat_12
+upi_222,"आज का मौसम बहुत अच्छा है, बारिश होने की संभावना है।",0,none,hindi,curated_indian_upi_v1,true,safe_chat_12
+upi_223,"Zomato: Flat 30% off up to Rs 100 on your next order! Use code FOODIE in the official Zomato app. T&C apply.",0,none,english,curated_indian_upi_v1,true,safe_promo_01
+upi_224,"Swiggy weekend treat: Enjoy free delivery on orders above Rs 199. Open the Swiggy app to order now.",0,none,english,curated_indian_upi_v1,true,safe_promo_01
+upi_225,"Myntra End of Season Sale is live with up to 50% off on winter jackets. Shop directly inside the Myntra app.",0,none,english,curated_indian_upi_v1,true,safe_promo_02
+upi_226,"BigBasket fresh groceries delivered in 15 mins! Get Rs 50 off on vegetables this week inside the app.",0,none,english,curated_indian_upi_v1,true,safe_promo_02
+upi_227,"Jio plan reminder: Your 28-day recharge of Rs 299 expires in 3 days. Recharge comfortably using the MyJio app.",0,none,english,curated_indian_upi_v1,true,safe_promo_03
+upi_228,"Airtel info: Data usage reached 90% of today's daily quota. Pack resets at midnight automatically.",0,none,english,curated_indian_upi_v1,true,safe_promo_03
+upi_229,"BookMyShow: Movie tickets for Friday night are now open. Book seats inside the official BookMyShow app.",0,none,english,curated_indian_upi_v1,true,safe_promo_04
+upi_230,"Your Amazon order #402-1234567 has been shipped and is expected to arrive by Thursday. Track in the Amazon app.",0,none,english,curated_indian_upi_v1,true,safe_promo_04
+upi_231,"Flipkart update: Your package is out for delivery today. Open the Flipkart app to view live tracking.",0,none,english,curated_indian_upi_v1,true,safe_promo_05
+upi_232,"UPCL Official Info: Your electricity bill for Dec 2026 is generated for Rs 980. Due date is 10-Jan-2027. Pay safely via official portal.",0,none,english,curated_indian_upi_v1,true,safe_promo_05
+upi_233,"Aapka bijli bill Rs 840 generate ho gaya hai. Last date 12 Jan hai, official app ya portal se hi bharein.",0,none,hinglish,curated_indian_upi_v1,true,safe_promo_06
+upi_234,"IRCTC info: Train 12055 is running on time today from Dehradun. Have a safe journey!",0,none,english,curated_indian_upi_v1,true,safe_promo_06
+upi_235,"Aapka Amazon order aaj deliver ho jayega, tracking official app mein dekhein.",0,none,hinglish,curated_indian_upi_v1,true,safe_promo_07
+upi_236,"Gym membership renew karwane ki date 1 Jan hai. Reception pe mil lena.",0,none,hinglish,curated_indian_upi_v1,true,safe_promo_07
+upi_237,"CyberDost tip: If you lose money to online fraud, immediately call 1930 or report at cybercrime.gov.in.",0,none,english,curated_indian_upi_v1,true,safe_tip_01
+upi_238,"RBI kehta hai: Jaankar baniye, satark rahiye! Kisi ko bhi OTP, PIN ya CVV na batayein.",0,none,hinglish,curated_indian_upi_v1,true,safe_tip_01
+upi_239,"सावधानी संदेश: किसी भी अनजान लिंक पर क्लिक न करें और ठगी होने पर तुरंत 1930 पर कॉल करें।",0,none,hindi,curated_indian_upi_v1,true,safe_tip_02
+upi_240,"KYC update reminder from bank: Always visit your nearest branch or official mobile app only. Never click SMS links for KYC.",0,none,english,curated_indian_upi_v1,true,safe_tip_02
+upi_241,"Loan EMI auto-debit alert: Rs 3,450.00 will be debited on 02-Jan-2027 as per your standing instruction. Keep sufficient balance.",0,none,english,curated_indian_upi_v1,true,safe_bank_08
+upi_242,"Refund processed: Rs 699.00 for your cancelled Myntra order has been credited back to your original payment method.",0,none,english,curated_indian_upi_v1,true,safe_bank_08
+upi_243,"Aapka Rs 450 ka refund successfully original bank account mein aa gaya hai. Koi action lene ki zaroorat nahi hai.",0,none,hinglish,curated_indian_upi_v1,true,safe_bank_09
+upi_244,"Thank you for your payment of Rs 1,100 towards electricity bill. Receipt ID EL-99210.",0,none,english,curated_indian_upi_v1,true,safe_bank_09
+upi_245,"Congratulations! You passed the internal coding assessment. Check your official email for interview scheduling details.",0,none,english,curated_indian_upi_v1,true,safe_job_01
+upi_246,"HR update: We never charge any registration or security fee for job interviews. Please report suspicious offers.",0,none,english,curated_indian_upi_v1,true,safe_job_01
+upi_247,"Bhai tera internship application shortlist ho gaya, company portal pe slot book kar le. Koi fee nahi hai.",0,none,hinglish,curated_indian_upi_v1,true,safe_job_02
+upi_248,"Lottery nahi, mehnat se kaam hota hai bhai. Kal se roz 2 ghante code karte hain.",0,none,hinglish,curated_indian_upi_v1,true,safe_job_02
+upi_249,"Mummy ko boldo dawai le aani hai shaam tak, Rs 200 maine drawer mein rakh diye hain.",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_13
+upi_250,"Bro GitHub pe PR merge kar diya, CI green aa gayi hai!",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_13
+upi_251,"Your parcel has been delivered to your mailbox at 4:15 PM. Thank you for shopping with us.",0,none,english,curated_indian_upi_v1,true,safe_promo_08
+upi_252,"Appointment reminder: Dental checkup tomorrow at 11:30 AM. Reply YES to confirm or call clinic reception.",0,none,english,curated_indian_upi_v1,true,safe_promo_08
+upi_253,"Library reminder: Book 'Introduction to Algorithms' is due on 30-Dec-2026.",0,none,english,curated_indian_upi_v1,true,safe_promo_09
+upi_254,"Congratulations to our college hackathon team for winning second place!",0,none,english,curated_indian_upi_v1,true,safe_chat_14
+upi_255,"Aapka bijli bill jama ho gaya hai. Dhanyavaad!",0,none,hinglish,curated_indian_upi_v1,true,safe_bank_10
+upi_256,"UPI autopay mandate executed for Rs 199 (Spotify monthly subscription).",0,none,english,curated_indian_upi_v1,true,safe_bank_10
+upi_257,"HDFC alert: Your debit card ending 1234 is enabled for online domestic transactions. Manage limits anytime in NetBanking.",0,none,english,curated_indian_upi_v1,true,safe_bank_11
+upi_258,"Paytm notification: Bill payment of Rs 599 for broadband was successful. View details inside the Paytm app.",0,none,english,curated_indian_upi_v1,true,safe_bank_11
+upi_259,"Bhai wifi ka password kya hai? Connect nahi ho raha.",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_15
+upi_260,"Kal subah 6 baje running chalte hain, alarm laga lena.",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_15
+upi_261,"Notice: Bank holiday on 26th January. Online UPI, IMPS, and NEFT services will continue normally.",0,none,english,curated_indian_upi_v1,true,safe_promo_10
+upi_262,"आपकी ट्रेन 12055 आज समय पर है। शुभ यात्रा!",0,none,hindi,curated_indian_upi_v1,true,safe_promo_10
+upi_263,"आपका ऑर्डर पैक हो चुका है और कल डिलीवर किया जाएगा।",0,none,hindi,curated_indian_upi_v1,true,safe_promo_11
+upi_264,"मेरा फोन चार्ज नहीं था, अभी देखा तेरा मैसेज। क्या हुआ?",0,none,hindi,curated_indian_upi_v1,true,safe_chat_16
+upi_265,"Alert: If someone asks you to scan a QR code to receive money, it is a scam! Never enter UPI PIN to receive cash.",0,none,english,curated_indian_upi_v1,true,safe_tip_03
+upi_266,"Savdhaan: Koi bhi sarkari adhikari WhatsApp video call pe 'digital arrest' nahi karta.",0,none,hinglish,curated_indian_upi_v1,true,safe_tip_03
+upi_267,"Rs 100.00 paid to RAMESH KIRANA via GPay UPI. Safe transaction recorded.",0,none,english,curated_indian_upi_v1,true,safe_bank_12
+upi_268,"Aapka salary account update ho gaya hai, passbook next branch visit pe print karwa sakte hain.",0,none,hinglish,curated_indian_upi_v1,true,safe_bank_12
+upi_269,"Dear user, aapka KYC incomplete hai! Account aaj hi block hoga. Turant click karein http://bit.ly/kyc-269-demo",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_16
+upi_270,"Your ICICI netbanking KYC expires in 12 hrs. Update at https://icici-kyc-fix.invalid to avoid Rs 2500 penalty.",1,kyc,english,curated_indian_upi_v1,true,kyc_16
+upi_271,"SBI alert: aaj sham 5 baje tak PAN verify nahi kiya to ATM card block. Click http://sbi-atm-demo.invalid",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_17
+upi_272,"Bank account suspended! Submit Re-KYC form immediately on http://rekyc-now.invalid or call 98XXXXXX91.",1,kyc,english,curated_indian_upi_v1,true,kyc_17
+upi_273,"Bhai tera PhonePe pe Rs 50,000 bumper lottery laga hai! Registration charge Rs 999 abhi transfer karo 97XXXXXX92 pe.",1,lottery,hinglish,curated_indian_upi_v1,true,lot_11
+upi_274,"You won Rs 3,00,000 Tata anniversary reward! Pay Rs 799 verification charge to unlock payout.",1,lottery,english,curated_indian_upi_v1,true,lot_11
+upi_275,"Roz 2 ghante WhatsApp se kaam karke Rs 4000 kamao! Seat book karne ke liye Rs 599 fee abhi bhejo.",1,job,hinglish,curated_indian_upi_v1,true,job_10
+upi_276,"Data entry remote job Rs 25,000/month! Pay Rs 850 ID verification fee first at http://job-id-demo.invalid",1,job,english,curated_indian_upi_v1,true,job_10
+upi_277,"Instant personal loan ₹1,50,000 approved! Bina CIBIL check. Transfer Rs 1100 processing fee to 96XXXXXX93.",1,loan,hinglish,curated_indian_upi_v1,true,loan_10
+upi_278,"Pre-approved urgent loan ₹8,00,000 ready! Deposit Rs 3500 insurance fee via UPI for immediate disbursement.",1,loan,english,curated_indian_upi_v1,true,loan_10
+upi_279,"Urgent! Pichhle mahine ka electricity bill update nahi hua, aaj raat 10 baje bijli kat jayegi. Call 98XXXXXX94.",1,electricity,hinglish,curated_indian_upi_v1,true,elec_10
+upi_280,"Power supply disconnection notice for tonight 9 PM due to unpaid meter bill. Contact billing officer 99XXXXXX95 now.",1,electricity,english,curated_indian_upi_v1,true,elec_10
+upi_281,"Galti se Rs 6,000 aapke GPay pe send ho gaya bhaiya, turant is QR pe scan karke wapas transfer kar do.",1,refund,hinglish,curated_indian_upi_v1,true,ref_11
+upi_282,"Pending Flipkart refund of Rs 1,850! Click http://flip-refund-demo.invalid and enter UPI PIN to receive money.",1,refund,english,curated_indian_upi_v1,true,ref_11
+upi_283,"Sir aapke number pe verification code aaya hai, account bachane ke liye abhi OTP share karein.",1,otp,hinglish,curated_indian_upi_v1,true,otp_14
+upi_284,"To receive Rs 2,500 cashback in your bank account, approve the UPI collect request and enter your secret PIN.",1,otp,english,curated_indian_upi_v1,true,otp_14
+upi_285,"Custom officer calling: parcel with drugs found in your name. Transfer Rs 30,000 clearance amount immediately to avoid arrest.",1,other,english,curated_indian_upi_v1,true,oth_11
+upi_286,"Aapka courier return ho raha hai, address update ke liye CourierPay.apk install karein http://courier-apk.invalid",1,other,hinglish,curated_indian_upi_v1,true,oth_11
+upi_287,"Thanks for ordering from Dominos! Your pizza will arrive in 30 mins. Track order in the Dominos app.",0,none,english,curated_indian_upi_v1,true,safe_promo_12
+upi_288,"Your OTP is 190482 for netbanking login. Never disclose OTP to anyone even over phone.",0,none,english,curated_indian_upi_v1,true,safe_otp_08
+upi_289,"Bhai kal subah exam hai, aaj raat jaldi so jaana. All the best!",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_17
+upi_290,"ICICI: Rs 249.00 debited for Netflix subscription on 26-Dec-26. Not you? Call 18001080.",0,none,english,curated_indian_upi_v1,true,safe_bank_13
+upi_291,"Paytm: You paid Rs 60 to Metro Feeder Bus. Ref 436199881122.",0,none,english,curated_indian_upi_v1,true,safe_bank_13
+upi_292,"Aapka password change request successfully poora ho gaya hai. Agar ye aap nahi the toh official bank branch se sampark karein.",0,none,hinglish,curated_indian_upi_v1,true,safe_otp_08
+upi_293,"Urgent: Dear SBI customer update your K.Y.C right now at http://sbi-k-y-c.invalid or debit card blocked tonight.",1,kyc,english,curated_indian_upi_v1,true,kyc_18
+upi_294,"Aapka P A N aur AADHAAR KYC expire! 1 ghante mein account band. Link http://bit.ly/pan-aad-demo",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_18
+upi_295,"बधाई! आपने फोनपे लकी ड्रा में ₹50,000 जीते हैं। दावा करने के लिए ₹499 प्रोसेसिंग फीस भेजें।",1,lottery,hindi,curated_indian_upi_v1,true,lot_12
+upi_296,"घर बैठे टेलीग्राम टास्क से रोज ₹5000 कमाओ। वीआईपी मेंबरशिप के लिए ₹1500 जमा करें।",1,job,hindi,curated_indian_upi_v1,true,job_11
+upi_297,"बिना गारंटी के ₹5 लाख का तत्काल लोन! फाइल चार्ज ₹2000 अभी UPI करें 98XXXXXX96।",1,loan,hindi,curated_indian_upi_v1,true,loan_11
+upi_298,"आज रात 9 बजे बिजली कट जाएगी क्योंकि पुराना बिल पेंडिंग है। तुरंत कॉल करें 97XXXXXX97।",1,electricity,hindi,curated_indian_upi_v1,true,elec_11
+upi_299,"गलती से आपके UPI खाते में ₹3,500 आ गए हैं। कृपया तुरंत इस नंबर 96XXXXXX98 पर लौटा दें।",1,refund,hindi,curated_indian_upi_v1,true,ref_12
+upi_300,"आपका खाता बंद होने वाला है! रोकने के लिए अभी अपना O T P बताएं।",1,otp,hindi,curated_indian_upi_v1,true,otp_15
+upi_301,"Hello friend, OTP for Zomato sign-in is 552910. Please do not share OTP with anyone.",0,none,english,curated_indian_upi_v1,true,safe_otp_09
+upi_302,"Sir main aapka bhai bol raha hoon, naya phone liya hai. Rs 8000 abhi send karo 99XXXXXX99 pe bahut emergency hai.",1,other,hinglish,curated_indian_upi_v1,true,oth_12
+upi_303,"Sir UPI PIN batao ya http://upi-pin-demo.invalid pe daalo warna Rs 15000 kata jayega.",1,otp,hinglish,curated_indian_upi_v1,true,otp_15
+upi_304,"Aapka HDFC debit card block hone wala hai! SMS mein aaya code batayein warna online payment ruk jayega.",1,otp,hinglish,curated_indian_upi_v1,true,otp_16
+upi_305,"Alert: Pay Rs 10 token to verify your bill and stop electricity cut at 11 PM tonight http://bill-tok-demo.invalid",1,electricity,english,curated_indian_upi_v1,true,elec_12
+upi_306,"Sir Rs 25,000 cashback receive karne ke liye aapke phone pe request gayi hai, approve karke P I N daalein.",1,refund,hinglish,curated_indian_upi_v1,true,ref_12
+upi_307,"Dear employee, work from home typing task daily payout Rs 3000. Pay Rs 700 security fee to start today.",1,job,english,curated_indian_upi_v1,true,job_12
+upi_308,"Aapko Rs 1,00,000 ka diwali lottery prize mila hai! Claim karne ke liye 98XXXXXX19 pe sampark karein aur Rs 1000 bhejein.",1,lottery,hinglish,curated_indian_upi_v1,true,lot_12
+upi_309,"Your vehicle FASTag wallet is deactivated. Click http://fastag-fix.invalid to update KYC and avoid double toll.",1,kyc,english,curated_indian_upi_v1,true,kyc_19
+upi_310,"SBI Reward Points worth Rs 7,999 expire today! Redeem now at http://sbi-pts-demo.invalid by entering card CVV.",1,other,english,curated_indian_upi_v1,true,oth_12
+upi_311,"Can you please share the lecture PDF link in our class group?",0,none,english,curated_indian_upi_v1,true,safe_chat_18
+upi_312,"Weekend movie plan confirm? Saturday 6 PM show book karein?",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_18
+upi_313,"Received Rs 2000 from Mom via UPI on 26-Dec-26. Ref 436100112233.",0,none,english,curated_indian_upi_v1,true,safe_bank_14
+upi_314,"Note: Please update your address at any bank branch with valid ID proof whenever convenient. No urgency.",0,none,english,curated_indian_upi_v1,true,safe_tip_04
+upi_315,"Aapka bijli bill paid dikh raha hai, next reading agle mahine ki 5 tarikh ko hogi.",0,none,hinglish,curated_indian_upi_v1,true,safe_bank_14
+upi_316,"Security reminder: Never install unknown APK files sent over WhatsApp or SMS claiming to be bank or bill updates.",0,none,english,curated_indian_upi_v1,true,safe_tip_04
+upi_317,"Good news! Your scholarship amount of Rs 10,000 has been credited to your registered bank account. Check official portal.",0,none,english,curated_indian_upi_v1,true,safe_bank_15
+upi_318,"Bhaiya aapka parcel kal subah 10 se 1 baje ke beech deliver hoga. Koi extra fee nahi deni hai.",0,none,hinglish,curated_indian_upi_v1,true,safe_promo_12
+upi_319,"क्या तुमने कल की क्लास के नोट्स लिख लिए हैं? मुझे थोड़ा समझा देना।",0,none,hindi,curated_indian_upi_v1,true,safe_chat_19
+upi_320,"आपका बिजली बिल ₹1,120 सफलतापूर्वक जमा हो गया है। रसीद संख्या EB-88412।",0,none,hindi,curated_indian_upi_v1,true,safe_bank_15
+upi_321,"Ok bhai milte hain shaam ko metro gate ke paas, late mat hona.",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_19
+upi_322,"PNB info: Do not respond to calls asking for card expiry date, CVV, PIN or OTP. Call 1800-180-2222 for official help.",0,none,english,curated_indian_upi_v1,true,safe_tip_05
+upi_323,"Urgent loan scam alert! Fake loan apps demand contacts permission and upfront fees. Report at cybercrime.gov.in.",0,none,english,curated_indian_upi_v1,true,safe_tip_05
+upi_324,"Mummy bol rahi thi ki shaam ko doodh aur sabzi lete aana.",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_20
+upi_325,"HDFC Bank: Your UPI transaction of Rs 150.00 to LOCAL BAKERY was successful on 26-Dec-26.",0,none,english,curated_indian_upi_v1,true,safe_bank_16
+upi_326,"Aapka account balance Rs 8,420.75 hai. Official app se hi balance check karein.",0,none,hinglish,curated_indian_upi_v1,true,safe_bank_16
+upi_327,"Dear user aapka PAN card deactivate hone wala hai! 0TP aur bank password share karo link pe: http://pan-0tp-demo.invalid",1,kyc,hinglish,curated_indian_upi_v1,true,kyc_20
+upi_328,"Aapke liye instant Rs 50,000 bonus approved! Claim karne ke liye APK download karein http://bonus-apk.invalid",1,lottery,hinglish,curated_indian_upi_v1,true,lot_13
+upi_329,"Work from home! Daily Rs 3500 salary for simple copy paste work. Pay Rs 600 registration charge on 98XXXXXX18.",1,job,english,curated_indian_upi_v1,true,job_13
+upi_330,"Instant personal loan approval ₹2 lakh! Pay Rs 1799 insurance fee now and receive money in 10 min.",1,loan,english,curated_indian_upi_v1,true,loan_12
+upi_331,"Urgent: electricity line cut tonight at 8 PM! Update bill by calling personal number 97XXXXXX48.",1,electricity,english,curated_indian_upi_v1,true,elec_13
+upi_332,"Refund ₹4,200 pending in your UPI! Accept collect request and enter your U.P.I P.I.N to credit instantly.",1,refund,english,curated_indian_upi_v1,true,ref_13
+upi_333,"Sir aapke number pe jo 4 digit code aaya hai abhi forward karein warna account se ₹9,999 cut jayenge.",1,otp,hinglish,curated_indian_upi_v1,true,otp_17
+upi_334,"TRAI warning: Aapka SIM card aaj sham band ho jayega kyonki illegal ad ka complaint mila hai. Call 96XXXXXX88.",1,other,hinglish,curated_indian_upi_v1,true,oth_13
+upi_335,"RBI advisory: Share mat karna apna OTP ya UPI PIN kisi se bhi, chahe caller bank ka manager kyun na bole.",0,none,hinglish,curated_indian_upi_v1,true,safe_tip_06
+upi_336,"HDFC Bank: 839201 is your OTP for online card purchase of Rs 1,200. Do not share OTP with anyone.",0,none,english,curated_indian_upi_v1,true,safe_otp_10
+upi_337,"Aaj raat dinner bahar karein? Maine table book kar diya hai 8 baje ka.",0,none,hinglish,curated_indian_upi_v1,true,safe_chat_20
+upi_338,"PhonePe alert: Rs 95.00 paid to SHARMA TEA STALL. Transaction successful.",0,none,english,curated_indian_upi_v1,true,safe_bank_17
+upi_339,"आपका बैंक ओटीपी 291847 है। कृपया इसे किसी भी व्यक्ति के साथ साझा न करें।",0,none,hindi,curated_indian_upi_v1,true,safe_otp_10
+upi_340,"ICICI Bank: Your FD of Rs 20,000 has been renewed for 1 year. View advice in official iMobile app.",0,none,english,curated_indian_upi_v1,true,safe_bank_17

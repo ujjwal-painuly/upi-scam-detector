@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: upi-scam-detector-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: STORE_FEEDBACK
+        value: "false"
+      - key: RATE_LIMIT_PER_MIN
+        value: "60"
